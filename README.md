@@ -3,6 +3,7 @@
 **Dataset EuroSAT · PyTorch · Studi kasus Windows · Tugas Sistem Operasi**
 
 Proyek ini mengukur pengaruh **sequential**, **multithreading**, dan **multiprocessing** terhadap performa pipeline data dan proses training Deep Learning, lalu menulis laporan analisisnya secara otomatis.
+
 ---
 
 ## 1. Persyaratan

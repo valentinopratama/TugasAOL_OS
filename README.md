@@ -3,14 +3,6 @@
 **Dataset EuroSAT · PyTorch · Studi kasus Windows · Tugas Sistem Operasi**
 
 Proyek ini mengukur pengaruh **sequential**, **multithreading**, dan **multiprocessing** terhadap performa pipeline data dan proses training Deep Learning, lalu menulis laporan analisisnya secara otomatis.
-
-Pertanyaan yang dijawab: *apakah menambah thread atau proses selalu membuat training lebih cepat?*
-
-- **Penjelasan algoritma dan konsep:** [`PENJELASAN_ALGORITMA.md`](PENJELASAN_ALGORITMA.md) — baca ini untuk memahami kodenya
-- **Hasil dan analisis:** `results/LAPORAN_HASIL.md` (dibuat setelah benchmark dijalankan)
-- **Tabel lengkap:** `results/tabel_ringkasan.md`
-- **Grafik:** `results/figures/`
-
 ---
 
 ## 1. Persyaratan

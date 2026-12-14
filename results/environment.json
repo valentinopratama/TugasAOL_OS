@@ -1,0 +1,112 @@
+{
+  "run_id": "20260930-133458",
+  "system": {
+    "os": "Windows 11 (10.0.26200)",
+    "os_machine": "AMD64",
+    "cpu_model": "13th Gen Intel(R) Core(TM) i7-13650HX",
+    "cpu_cores_physical": 14,
+    "cpu_cores_logical": 20,
+    "ram_total_gb": 15.62,
+    "ram_available_gb_at_start": 1.65,
+    "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "gpu_total_vram_mb": null,
+    "gpu_monitor_backend": "nvidia-smi",
+    "python_version": "3.14.4",
+    "python_implementation": "CPython",
+    "python_gil_enabled": true,
+    "framework": "PyTorch 2.14.0+cpu",
+    "torch_version": "2.14.0+cpu",
+    "torch_cuda_build": null,
+    "cuda_available": false,
+    "cudnn_version": null,
+    "torch_default_intraop_threads": 14,
+    "torch_interop_threads": 14,
+    "multiprocessing_start_method": "spawn",
+    "numpy_version": "2.5.3",
+    "pillow_version": "12.3.0",
+    "psutil_version": "7.2.2",
+    "hostname": "LAPTOP-4RA1CPK5"
+  },
+  "dataset": {
+    "dataset_name": "EuroSAT (RGB, 10 kelas, 64x64)",
+    "dataset_root": "D:\\Materi Kuliah\\Semester 5\\OS\\Tugas 1\\dataset\\EuroSAT",
+    "num_classes": 10,
+    "class_names": [
+      "AnnualCrop",
+      "Forest",
+      "HerbaceousVegetation",
+      "Highway",
+      "Industrial",
+      "Pasture",
+      "PermanentCrop",
+      "Residential",
+      "River",
+      "SeaLake"
+    ],
+    "split_sizes_available": {
+      "train": 18900,
+      "validation": 5400,
+      "test": 2700
+    },
+    "train_samples_used": 18900,
+    "test_samples_used": 2700,
+    "train_class_distribution": {
+      "AnnualCrop": 2100,
+      "Forest": 2100,
+      "HerbaceousVegetation": 2100,
+      "Highway": 1750,
+      "Industrial": 1750,
+      "Pasture": 1400,
+      "PermanentCrop": 1750,
+      "Residential": 2100,
+      "River": 1750,
+      "SeaLake": 2100
+    },
+    "batch_size": 128,
+    "epochs": 3,
+    "image_size": "64x64",
+    "dataset_size": "18900 gambar latih + 2700 gambar uji (dari total 27000 gambar EuroSAT)",
+    "transform_light": [
+      "ToTensor()",
+      "Normalize(mean=(0.3444, 0.3803, 0.4078), std=(0.2037, 0.1366, 0.1148))"
+    ],
+    "transform_heavy": [
+      "RandomCrop(size=64, padding=8)",
+      "RandomHorizontalFlip(p=0.5)",
+      "RandomRotation(degrees=15.0)",
+      "ColorJitter(brightness=0.4, contrast=0.4, saturation=0.4, hue=0.1)",
+      "GaussianBlur(radius=(0.1, 1.5))",
+      "ToTensor()",
+      "Normalize(mean=(0.3444, 0.3803, 0.4078), std=(0.2037, 0.1366, 0.1148))"
+    ]
+  },
+  "prewarm": {
+    "train": {
+      "n_files": 18900,
+      "elapsed_sec": 12.17532929999993,
+      "total_mb": 61.32415580749512,
+      "us_per_file": 644.1973174603138,
+      "num_threads": 8
+    },
+    "test": {
+      "n_files": 2700,
+      "elapsed_sec": 1.7371560999999929,
+      "total_mb": 8.748564720153809,
+      "us_per_file": 643.3911481481456,
+      "num_threads": 8
+    }
+  },
+  "device_training": "cpu",
+  "warmup_sec": 1.7473519999998643,
+  "storage_latency": {
+    "n_files": 300,
+    "cold_sec": 2.594873000000007,
+    "warm_sec": 0.018793299999742885,
+    "cold_us_per_file": 8649.57666666669,
+    "warm_us_per_file": 62.64433333247628,
+    "cold_mb_per_sec": 0.37798811203485944,
+    "warm_mb_per_sec": 52.19046927647903,
+    "speedup_warm_vs_cold": 138.07436693052884
+  },
+  "total_runtime_min": 77.89383225833332
+}

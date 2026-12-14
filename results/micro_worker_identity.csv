@@ -1,0 +1,4 @@
+method,workers,main_pid,distinct_pids,pids,distinct_thread_ids,uses_main_pid_only,samples_in_order
+sequential,0,6012,1,6012,1,True,True
+threading,4,6012,1,6012,4,True,True
+multiprocessing,4,6012,4,"884,34452,35884,38624",4,False,True

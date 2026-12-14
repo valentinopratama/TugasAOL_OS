@@ -1,0 +1,59 @@
+{
+  "preset": "full",
+  "run_id": "20260930-133458",
+  "dataset_root": "dataset\\EuroSAT",
+  "output_dir": "results",
+  "train_samples": null,
+  "test_samples": null,
+  "batch_size": 128,
+  "epochs": 3,
+  "model_width": 32,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0005,
+  "thread_counts": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "process_counts": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "workloads": [
+    "LIGHT",
+    "HEAVY"
+  ],
+  "storage_modes": [
+    "disk"
+  ],
+  "repeats_pipeline": 3,
+  "repeats_training": 2,
+  "warmup_batches": 8,
+  "monitor_interval_sec": 0.25,
+  "randomize_order": true,
+  "seed": 42,
+  "prefetch_factor": 2,
+  "persistent_workers": true,
+  "pin_memory": null,
+  "intraop_threads_pipeline": 1,
+  "intraop_threads_train": null,
+  "force_cpu": false,
+  "cudnn_benchmark": true,
+  "run_pipeline": true,
+  "run_training": true,
+  "run_micro": true,
+  "prewarm_cache": true,
+  "evaluate_every_epoch": true,
+  "save_timeseries": true,
+  "micro_worker_counts": [
+    2,
+    4
+  ],
+  "micro_python_iterations": 3000000,
+  "micro_hash_rounds": 12,
+  "micro_decode_rounds": 400,
+  "micro_tasks_per_worker": 2
+}

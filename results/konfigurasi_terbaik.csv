@@ -1,0 +1,7 @@
+skenario,profil,konfigurasi,waktu_sec,speedup,throughput_img_per_sec
+A - pipeline steady state (disk),HEAVY,Multiprocessing (4),4.4015227333332705,3.5119613983288693,4295.800903990576
+A - pipeline steady state (disk),LIGHT,Multiprocessing (8),1.2309949666666096,5.538895515115913,15356.710929144398
+B - total training 2x ulang,HEAVY,Multithreading (2),80.99635430000012,3.01151206073481,701.578462566958
+B - epoch steady state,HEAVY,Multiprocessing (2),26.47071679999999,3.625695878397979,715.3882168167663
+B - total training 2x ulang,LIGHT,Multithreading (2),74.58590805000017,1.5939000979957803,760.5615537240176
+B - epoch steady state,LIGHT,Multithreading (2),24.540392725000288,1.5988145479036693,771.5953711519466

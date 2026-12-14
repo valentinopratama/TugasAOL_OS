@@ -1,0 +1,4 @@
+storage_mode,workload,method,dari_workers,ke_workers,waktu_dari_sec,waktu_ke_sec,perlambatan_persen
+disk,HEAVY,multiprocessing,4,8,4.4015227333332705,7.688776099999889,74.68445730773685
+disk,HEAVY,threading,4,8,11.03690340000018,12.159635866666653,10.172531424588316
+disk,LIGHT,threading,4,8,4.38012793333337,5.198870966666618,18.692217346039207
